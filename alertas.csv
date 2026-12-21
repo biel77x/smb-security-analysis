@@ -1,0 +1,5 @@
+hora,origem,sinal,eventos
+08:12:00,P2,Falhas repetidas,"03, 04, 05"
+08:13:00,P2,Sucesso após falhas,"03, 04, 05, 06"
+08:22:00,P3,Várias contas,"07, 08, 09"
+08:32:00,P4,Falhas repetidas,"10, 11, 12"
